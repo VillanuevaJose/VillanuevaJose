@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=185&section=header&text=Jos%C3%A9%20Villanueva&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Product%20Engineer%20%26%20Full-Stack%20(AI-Native)%20%E2%80%A2%20Next.js%20%C2%B7%20React%20%C2%B7%20PostgreSQL&descAlignY=64&descSize=15" alt="Banner José Villanueva" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=200&section=header&text=Jos%C3%A9%20Villanueva&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Product%20Engineer%20%E2%80%A2%20Full-Stack%20AI-Native%20%E2%80%A2%20Next.js%20%C2%B7%20React%20%C2%B7%20PostgreSQL&descAlignY=63&descSize=14" alt="Banner José Villanueva" />
 </div>
 
 <div align="center">
